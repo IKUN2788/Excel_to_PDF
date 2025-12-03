@@ -1,3 +1,6 @@
+<img width="602" height="789" alt="image" src="https://github.com/user-attachments/assets/2db0415a-36d3-4f05-a1cb-08c7182ab49e" />
+<img width="1823" height="739" alt="image" src="https://github.com/user-attachments/assets/cfcd80ab-6579-4ee7-bc8b-62010517f391" />
+
 # Excel 转 PDF 转换工具
 
 这是一个使用 Python 和 PyQt5 开发的桌面应用程序，可以将 Excel 文件（.xlsx, .xls）批量转换为 PDF 文件。
